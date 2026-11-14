@@ -1,0 +1,47 @@
+Faddey Inn acceptance testing
+Date: 2026-11-14
+Preview: http://localhost:3000/
+Build mode: Next.js production build, served using npm run start -- --port 3000
+
+Final result
+- npm run build: PASS (includes TypeScript checking and 14 static blog pages)
+- npm run test:uat: PASS, 21 passed and 1 skipped in 18.9 seconds
+- The skipped case is the mobile-menu interaction test in the desktop project. Its mobile equivalent passed.
+- git diff --check: PASS
+
+Browser coverage
+- Automated headless Google Chrome, desktop viewport and iPhone 13 mobile emulation.
+- Horizontal overflow checks at 320, 375, 390, 768, 1024 and 1440 pixels.
+- No physical-device or Safari/Firefox testing is claimed.
+
+Verified flows
+- Homepage headline, header Book a Room link and shared footer.
+- Room photo and WhatsApp booking action in the main stay banner.
+- Destination category filtering and suggested route links.
+- Map destination selection, details links, zoom limits and zoom reset.
+- Hero image selection and slideshow pause/play.
+- Mobile navigation selection and Escape dismissal.
+- Blogs index and all 14 article routes, meta descriptions and BlogPosting structured data.
+- Permanent redirects from legacy /journal URLs and 404 response for an unknown blog.
+- Horizontal gallery arrow navigation on desktop and mobile.
+- Reduced-motion fallback and automated axe WCAG 2 A/AA and WCAG 2.1 A/AA scans on the homepage, blogs index and a representative blog article. No violations reported by those scans in the final run.
+- Footer, map and gallery screenshots were captured; visual spot checks were made during implementation.
+
+Practical boundaries
+- Phone, WhatsApp and Google Maps destinations were checked as link targets. No call, message, reservation or payment was submitted.
+- Automated accessibility scans and browser emulation are evidence for the tested cases, not a claim of exhaustive manual accessibility or device certification.
+
+Repeat
+1. npm run build
+2. npm run start -- --port 3000
+3. npm run test:uat
+Optional: UAT_BASE_URL can point the test suite at another running local preview.
+
+Artifacts
+- playwright-report/index.html
+- test-results/footer-desktop.png
+- test-results/footer-mobile.png
+- test-results/map-desktop.png
+- test-results/map-mobile.png
+- test-results/discovery-gallery-desktop.png
+- test-results/discovery-gallery-mobile.png
