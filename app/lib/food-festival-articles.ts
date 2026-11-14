@@ -7,7 +7,7 @@ export const foodFestivalArticles: Article[] = [
     slug: "kulasai-dasara-kulasekarapattinam-stay",
     title: "Kulasai Dasara: where to stay for Kulasekarapattinam’s great festival",
     description: "Thousands of devotees in Kali vesham, drums through the night and a seashore finale on Vijayadashami. How to experience Kulasai Dasara calmly, with a quiet room in Nazareth to return to.",
-    category: "Festivals", readTime: "4 min read",
+    category: "Festivals", readTime: "2 min read",
     image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated coastline with a temple gopuram near Tiruchendur",
     sections: [
       { heading: "A festival unlike any other", paragraphs: ["Every year during Navaratri, the Mutharamman temple at Kulasekarapattinam — Kulasai to locals — hosts one of Tamil Nadu’s most spectacular festivals. Devotees who have taken vows dress as Kali, kings, saints and spirits, travelling from village to village with drums and collecting offerings before returning to the temple.", "The festival builds over roughly ten days and reaches its peak on Vijayadashami night, when the goddess’s victory over Mahishasura is enacted beside the sea in front of enormous crowds."] },
@@ -22,7 +22,7 @@ export const foodFestivalArticles: Article[] = [
     slug: "tirunelveli-halwa-guide",
     title: "Tirunelveli halwa: a sweet worth the journey (and a room to come back to)",
     description: "Glossy, ghee-rich and served warm — Tirunelveli halwa is the city’s most famous taste. Here’s how to plan a halwa evening from Nazareth.",
-    category: "Local flavours", readTime: "3 min read",
+    category: "Local flavours", readTime: "2 min read",
     image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated riverside town on the Tamirabarani",
     sections: [
       { heading: "What makes it special", paragraphs: ["Tirunelveli halwa is made from wheat, sugar and generous amounts of ghee, stirred for hours until it turns dark, glossy and wobbly. Locals will tell you the Tamirabarani’s water gives it a flavour no other town can copy.", "It is best eaten warm, scooped onto a piece of banana leaf straight from the shop — a very different experience from the boxed halwa you might buy to take home."] },
@@ -37,7 +37,7 @@ export const foodFestivalArticles: Article[] = [
     slug: "thoothukudi-macaroons",
     title: "Thoothukudi macaroons: the Pearl City’s cashew sweet",
     description: "Light, crisp and full of cashew, Thoothukudi’s macaroons are a colonial-era bakery treat that became a southern icon. Where they come from and how to fit them into your trip.",
-    category: "Local flavours", readTime: "3 min read",
+    category: "Local flavours", readTime: "2 min read",
     image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated port and basilica at Thoothukudi",
     sections: [
       { heading: "A sweet with a seafaring past", paragraphs: ["Thoothukudi’s macaroons are small, cone-shaped meringues made from egg whites, sugar and crushed cashew nuts, baked until crisp outside and slightly chewy inside. They are often linked to the town’s long history of European trade and its Christian bakery traditions.", "Unlike French macarons, there is no filling — just a delicate, nutty bite that dissolves almost instantly."] },
@@ -52,7 +52,7 @@ export const foodFestivalArticles: Article[] = [
     slug: "tiruchendur-kanda-sashti-stay",
     title: "Tiruchendur Kanda Sashti: planning your stay for Soorasamharam",
     description: "Kanda Sashti brings huge crowds to Tiruchendur’s seashore Murugan temple. How to plan the festival days, avoid the crush and still sleep well.",
-    category: "Festivals", readTime: "4 min read",
+    category: "Festivals", readTime: "2 min read",
     image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated Tiruchendur temple beside the sea",
     sections: [
       { heading: "The festival", paragraphs: ["Kanda Sashti is a six-day festival in the Tamil month of Aippasi, usually falling in October or November. At Tiruchendur, one of Lord Murugan’s six sacred abodes, it ends with Soorasamharam — the enactment of Murugan’s victory over the demon Soorapadman on the seashore.", "Many devotees fast through the festival days, and the final evening draws one of the largest gatherings of the year."] },
@@ -67,7 +67,7 @@ export const foodFestivalArticles: Article[] = [
     slug: "udangudi-karupatti-palm-jaggery",
     title: "Udangudi karupatti: the palm jaggery of the red-sand country",
     description: "Made from palmyra sap on the red soils near Udangudi, karupatti is the south’s traditional sweetener. Meet the palm country just south of Nazareth.",
-    category: "Local flavours", readTime: "3 min read",
+    category: "Local flavours", readTime: "2 min read",
     image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated red sand dunes and palmyra palms",
     sections: [
       { heading: "From palm to block", paragraphs: ["Karupatti is jaggery made by boiling the sweet sap of the palmyra palm until it thickens, then setting it in moulds. The palms around Udangudi grow on the region’s famous red sands, and Udangudi panangkarupatti has been recognised with a Geographical Indication tag.", "Its taste is deeper and less sharp than cane sugar — try it in coffee, sweets or simply broken into pieces."] },
@@ -82,7 +82,7 @@ export const foodFestivalArticles: Article[] = [
     slug: "south-tamil-nadu-sweets-trail",
     title: "A sweets trail from Nazareth: halwa, macaroons, karupatti and kadalai mittai",
     description: "Four famous tastes within reach of Nazareth — and how to plan a two-night stay so you can enjoy every one of them without rushing.",
-    category: "Local flavours", readTime: "4 min read",
+    category: "Local flavours", readTime: "2 min read",
     image: "/images/faddey-property-6.png", imageAlt: "A made-up double room at Faddey Inn",
     sections: [
       { heading: "Four sweets, four towns", paragraphs: ["Tirunelveli halwa — warm, glossy and rich with ghee. Thoothukudi macaroons — crisp cashew meringues from the port city. Udangudi karupatti — palm jaggery from the red-sand country. And Kovilpatti kadalai mittai — the GI-tagged peanut and jaggery candy from the north of the district.", "Each one belongs to a different town, which makes a sweets trail a lovely excuse to see the region."] },
@@ -97,7 +97,7 @@ export const foodFestivalArticles: Article[] = [
     slug: "manapad-holy-cross-feast-stay",
     title: "Manapad: cliffs, the sea and the Holy Cross feast",
     description: "Manapad’s clifftop Holy Cross Church and its September feast draw pilgrims from across the south. How to plan a calm visit from Nazareth.",
-    category: "Festivals", readTime: "3 min read",
+    category: "Festivals", readTime: "2 min read",
     image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated white church on the cliffs at Manapad",
     sections: [
       { heading: "A church on the cliffs", paragraphs: ["Manapad is a coastal village south of Tiruchendur, known for its rocky headland, wide sea views and the historic Holy Cross Church. Its long Catholic heritage makes it one of the most visited pilgrim spots on this coast.", "Even outside feast days, sunset from the cliffs is one of the most memorable sights in the area."] },

@@ -21,7 +21,7 @@ export const articles: Article[] = [
     slug: "nazareth-tamil-nadu-travel-guide",
     title: "A first-time visitor’s guide to Nazareth, Tamil Nadu",
     description: "Get to know Nazareth in Thoothukudi district, from St. John’s Cathedral to planning a relaxed visit with time for the surrounding region.",
-    category: "Know Nazareth", readTime: "3 min read",
+    category: "Know Nazareth", readTime: "2 min read",
     image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated discovery landscape inspired by the Nazareth region",
     sections: [
       { heading: "Start with the town itself", paragraphs: ["Nazareth is a town in Tamil Nadu’s Thoothukudi district. For a visitor, it offers a different rhythm from the larger cities: a place to spend time with family, attend a local occasion or begin a journey into the surrounding region.", "Resist the temptation to turn every day into a long driving circuit. Leave your arrival day open, settle into your room and get your bearings before deciding how far you want to travel."] },
@@ -35,7 +35,7 @@ export const articles: Article[] = [
     slug: "day-trips-from-nazareth",
     title: "Day trips from Nazareth: choose your kind of journey",
     description: "Ideas for coastal outings and heritage visits from Nazareth, with a practical approach to planning a day around southern Tamil Nadu.",
-    category: "Local guide", readTime: "3 min read",
+    category: "Local guide", readTime: "2 min read",
     image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated coastal villages, a temple and archaeological landscape",
     sections: [
       {heading:"For a coastal day", paragraphs:["Tiruchendur and Manapad feature in the district’s tourism guide. You could build a day around one of them, leaving time for the journey and a relaxed meal rather than rushing between several stops.","If you want to combine destinations, preview the route before committing. Opening hours, traffic and time spent at a place of worship can change how much comfortably fits into the day."]},
@@ -48,7 +48,7 @@ export const articles: Article[] = [
     slug: "choosing-a-stay-in-nazareth",
     title: "Looking for a top stay in Nazareth? Start with these essentials",
     description: "A practical checklist for comparing rooms in Nazareth: location, air conditioning, parking, room photos, rates and arrival arrangements.",
-    category: "Stay tips", readTime: "3 min read",
+    category: "Stay tips", readTime: "2 min read",
     image: "/images/faddey-property-6.png", imageAlt: "Double bed and wooden furniture in a Faddey Inn room",
     sections:[
       {heading:"Choose for your trip, not just a ranking",paragraphs:["The right place to stay depends on why you are travelling. A family visit, pilgrimage and work trip can each call for a different location and daily routine. Start with your main destination and check the actual route from the property.","A list of top stays cannot tell you whether a particular room suits your needs. Compare current room details, recent photographs and the booking terms before deciding."]},
@@ -61,7 +61,7 @@ export const articles: Article[] = [
     slug:"nazareth-travel-packing-tips",
     title:"A little preparation: practical tips for your Nazareth stay",
     description:"Plan a smoother visit to Nazareth with a simple packing list, arrival checklist and advice for organising family visits and days out.",
-    category:"Travel tips", readTime:"3 min read",
+    category:"Travel tips", readTime: "2 min read",
     image:"/images/faddey-property-5.png",imageAlt:"An air-conditioned Faddey Inn guest room",
     sections:[
       {heading:"Before you set off",paragraphs:["Save your accommodation address, phone number and booking confirmation on your phone. Share your expected arrival time with the property, especially if your journey involves a late arrival or a connection.","Confirm the name and location of any event or place of worship you plan to visit. Similar place names and alternate spellings can cause confusion, so use the venue’s own address when arranging your journey."]},

@@ -1,14 +1,40 @@
 import type { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
 import SiteFooter from "../components/SiteFooter";
+import BlogIndex from "../components/BlogIndex";
+import Link from "next/link";
+import { BlogArt, BlogHeader } from "../components/BlogParts";
 import { articles } from "../lib/articles";
+import { bookingFor, whatsappLink } from "../lib/blog-booking";
+
+// The post shown in the hero; it is left out of the list below.
+const PINNED_SLUG = "nazareth-tamil-nadu-travel-guide";
 
 export const metadata: Metadata = {
-  title: "Nazareth Travel Guides & Stay Tips | Faddey Inn Blogs",
-  description: "Explore Nazareth, plan day trips in southern Tamil Nadu and find practical room-booking and travel tips from the Faddey Inn blogs.",
+  title: "Nazareth Travel Guides, Festivals & Local Food | Faddey Inn Blogs",
+  description: "Festivals, local sweets and day trips around Nazareth, Tamil Nadu — with practical tips and AC rooms at Faddey Inn to come back to.",
+  alternates: { types: { "application/rss+xml": "/blogs/rss.xml" } },
 };
 
 export default function BlogsPage() {
-  return <div className="journal-page" id="top"><a className="skip-link" href="#blog-content">Skip to content</a><header className="journal-header"><Link href="/" aria-label="Faddey Inn home"><Image src="/faddey.svg" alt="Faddey Inn" width={145} height={54}/></Link><Link className="inn-button small" href="https://wa.me/917200864304">Book a Room ↗</Link></header><main id="blog-content"><div className="journal-title"><p className="eyebrow">The Faddey blogs</p><h1>Know the place.<br /><em>Enjoy the journey.</em></h1><p>Local guides, thoughtful travel tips and a closer look at Nazareth and southern Tamil Nadu.</p></div><div className="journal-grid">{[...articles].reverse().map(article=><article key={article.slug}><Link href={`/blogs/${article.slug}`}><div className="journal-card-image"><Image src={article.image} alt={article.imageAlt} fill sizes="(max-width:700px) 100vw, 50vw" /></div><p className="eyebrow">{article.category} · {article.readTime}</p><h2>{article.title}</h2><p>{article.description}</p><span className="text-link">Read the guide ↗</span></Link></article>)}</div></main><SiteFooter /></div>;
+  const pinned = articles.find(article => article.slug === PINNED_SLUG) ?? articles[0];
+  const cards = articles.filter(article => article.slug !== pinned.slug).map(({ slug, title, description, category, readTime, image, imageAlt, ...rest }) => ({ slug, title, description, category, readTime, image, imageAlt, bookingMessage: bookingFor({ slug, title, description, category, readTime, image, imageAlt, ...rest }).message }));
+  return <div className="journal-page blog-page" id="top">
+    <a className="skip-link" href="#blog-content">Skip to content</a>
+    <BlogHeader />
+    <main id="blog-content">
+      <section className="blog-hero">
+        <div><p className="eyebrow">The Faddey blogs</p><h1>Festivals, flavours<br /><em>&amp; places worth the trip.</em></h1><p>Local guides to southern Tamil Nadu — from Kulasai Dasara to Tirunelveli halwa — written by the people who’ll host you in Nazareth.</p><a className="blog-rss" href="/blogs/rss.xml">RSS feed ↗</a></div>
+        <article className="blog-pinned">
+          <Link href={`/blogs/${pinned.slug}`} className="blog-pinned-art"><BlogArt article={pinned} sizes="(max-width:900px) 100vw, 40vw" priority /><span className="blog-pin-badge">📌 Pinned</span></Link>
+          <div className="blog-pinned-copy">
+            <p className="blog-meta"><span>{pinned.category}</span>{pinned.readTime}</p>
+            <h2><Link href={`/blogs/${pinned.slug}`}>{pinned.title}</Link></h2>
+            <div className="blog-card-actions"><Link className="blog-read" href={`/blogs/${pinned.slug}`}>Read the guide</Link><a className="blog-book" href={whatsappLink(bookingFor(pinned).message)}>Book for this trip ↗</a></div>
+          </div>
+        </article>
+      </section>
+      <BlogIndex cards={cards} />
+    </main>
+    <SiteFooter />
+  </div>;
 }

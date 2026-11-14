@@ -27,7 +27,7 @@ const places = [
   { name: "Kulasekarapattinam", category: "Faith & heritage", detail: "Mutharamman Temple, known for its vibrant Dasara celebrations.", query: "Kulasekarapattinam Mutharamman Temple" },
 ];
 const circuits = [
-  { title: "A day by the sea", stops: ["Nazareth", "Tiruchendur", "Kulasekarapattinam", "Manapad", "Nazareth"], note: "Temple visits, coastal scenery and time to slow down.", destination: "Manapad", waypoints: "Tiruchendur|Kulasekarapattinam" },
+  { title: "Temples on the shore", stops: ["Nazareth", "Tiruchendur", "Kulasekarapattinam", "Manapad", "Nazareth"], note: "Murugan’s seashore temple, Kulasai’s Mutharamman and Manapad’s clifftop church — with sea breeze all the way.", destination: "Manapad", waypoints: "Tiruchendur|Kulasekarapattinam" },
   { title: "Stories of the south", stops: ["Nazareth", "Korkai", "Adichanallur", "Srivaikuntam", "Nazareth"], note: "Ancient trade, archaeology and the Tamirabarani region.", destination: "Srivaikuntam", waypoints: "Korkai|Adichanallur" },
   { title: "Closer to local life", stops: ["Nazareth", "Mudalur", "Nalumavadi", "Udankudi", "Nazareth"], note: "Living heritage, places of prayer and palm-jaggery country.", destination: "Udankudi", waypoints: "Mudalur|Nalumavadi" },
 ];

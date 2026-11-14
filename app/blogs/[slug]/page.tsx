@@ -2,25 +2,65 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import SiteFooter from "../../components/SiteFooter";
+import { BookingForm } from "../../components/BlogBooking";
+import { BlogArt, BlogHeader } from "../../components/BlogParts";
+import BlogShare from "../../components/BlogShare";
 import { notFound } from "next/navigation";
 import { articles } from "../../lib/articles";
+import { bookingFor, PHONE, PHONE_LABEL, whatsappLink } from "../../lib/blog-booking";
 
 type Props = { params: Promise<{slug:string}> };
-const DEFAULT_BOOKING = { eyebrow: "Make Nazareth your starting point", heading: "Planning a stay?", copy: "Ask about Standard AC and Deluxe AC rooms at Faddey Inn.", message: "Hello Faddey Inn, I read your guide and would like to enquire about a room." };
-const whatsappLink = (message: string) => `https://wa.me/917200864304?text=${encodeURIComponent(message)}`;
 export const dynamicParams = false;
 export function generateStaticParams() { return articles.map(article=>({slug:article.slug})); }
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {slug}=await params;
   const article=articles.find(item=>item.slug===slug);
   if(!article) notFound();
-  return {title:`${article.title} | Faddey Inn`,description:article.description,openGraph:{title:article.title,description:article.description,type:"article"}};
+  return {title:`${article.title} | Faddey Inn`,description:article.description,openGraph:{title:article.title,description:article.description,type:"article"},alternates:{types:{"application/rss+xml":"/blogs/rss.xml"}}};
 }
 export default async function ArticlePage({params}:Props) {
   const {slug}=await params;
   const article=articles.find(item=>item.slug===slug);
   if(!article) notFound();
-  const booking=article.booking ?? DEFAULT_BOOKING;
+  const booking=bookingFor(article);
+  const related=[...articles.filter(item=>item.slug!==article.slug&&item.category===article.category),...articles.filter(item=>item.slug!==article.slug&&item.category!==article.category)].slice(0,3);
   const schema={"@context":"https://schema.org","@type":"BlogPosting",headline:article.title,description:article.description,author:{"@type":"Organization",name:"Faddey Inn"},publisher:{"@type":"Organization",name:"Faddey Inn"},inLanguage:"en-IN",articleSection:article.category};
-  return <div className="journal-page article-page" id="top"><a className="skip-link" href="#blog-content">Skip to content</a><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,"\\u003c")}}/><header className="journal-header"><Link href="/" aria-label="Faddey Inn home"><Image src="/faddey.svg" alt="Faddey Inn" width={145} height={54}/></Link><Link className="text-link" href="/blogs">All blogs ↗</Link></header><main id="blog-content"><article><header className="article-title"><p className="eyebrow">{article.category} · {article.readTime}</p><h1>{article.title}</h1><p>{article.description}</p><p className="article-byline">By Faddey Inn · Nazareth, Tamil Nadu</p></header><div className="article-hero"><Image src={article.image} alt={article.imageAlt} fill sizes="(max-width:1000px) 100vw, 1000px" priority/></div><div className="article-body"><nav className="article-contents" aria-label="In this guide"><p className="eyebrow">In this guide</p>{article.sections.map((section,index)=><a href={`#section-${index+1}`} key={section.heading}>{section.heading} ↓</a>)}</nav>{article.sections.map((section,index)=><section key={section.heading} id={`section-${index+1}`}><h2>{section.heading}</h2>{section.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}{index===1 && article.booking && <aside className="article-nudge"><p>{booking.copy}</p><a href={whatsappLink(booking.message)}>Ask about rooms ↗</a></aside>}</section>)}{article.sources.length>0 && <aside className="article-sources"><h2>Further reading</h2>{article.sources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a>)}</aside>}<div className="article-booking"><p className="eyebrow">{booking.eyebrow}</p><h2>{booking.heading}</h2><p>{booking.copy}</p><a className="inn-button" href={whatsappLink(booking.message)}>Check availability on WhatsApp ↗</a><Link className="text-link" href="/#discovery-map">Explore the discovery map ↗</Link></div><h2>More from the blogs</h2><div className="related-guides">{articles.filter(item=>item.slug!==article.slug).slice(0,3).map(item=><Link key={item.slug} href={`/blogs/${item.slug}`}>{item.title} ↗</Link>)}</div></div></article></main><SiteFooter /></div>;
+  return <div className="journal-page blog-page article-page" id="top">
+    <a className="skip-link" href="#blog-content">Skip to content</a>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,"\\u003c")}}/>
+    <BlogHeader />
+    <main id="blog-content">
+      <header className="post-hero">
+        <nav className="post-crumbs" aria-label="Breadcrumb"><Link href="/blogs">Blogs</Link><span aria-hidden="true">/</span>{article.category}</nav>
+        <h1>{article.title}</h1>
+        <p>{article.description}</p>
+        <p className="blog-meta"><span>{article.category}</span>{article.readTime} · By Faddey Inn, Nazareth</p>
+      </header>
+      <div className="post-art"><BlogArt article={article} sizes="(max-width:1200px) 100vw, 1200px" priority /></div>
+      <div className="post-layout">
+        <article className="post-body">
+          {article.sections.map((section,index)=><section key={section.heading} id={`section-${index+1}`}>
+            <h2>{section.heading}</h2>{section.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}
+            {index===1 && <aside className="article-nudge"><p><strong>{booking.eyebrow}.</strong> {booking.copy}</p><a href={whatsappLink(booking.message)}>Ask about rooms ↗</a></aside>}
+          </section>)}
+          {article.sources.length>0 && <aside className="article-sources"><h2>Further reading</h2>{article.sources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a>)}</aside>}
+          <BlogShare title={article.title} />
+          <section className="post-booking" aria-labelledby="post-booking-title">
+            <div className="post-booking-art"><Image src="/images/faddey-property-6.png" alt="A made-up double room at Faddey Inn" fill sizes="(max-width:900px) 100vw, 360px" /></div>
+            <div><p className="eyebrow">{booking.eyebrow}</p><h2 id="post-booking-title">{booking.heading}</h2><p>{booking.copy}</p><BookingForm message={booking.message} /><p className="blog-hero-note">Prefer to talk? <a href={`tel:${PHONE}`}>Call {PHONE_LABEL}</a></p></div>
+          </section>
+        </article>
+        <aside className="post-aside" aria-label="Guide contents and booking">
+          <nav className="post-contents" aria-label="In this guide"><p className="eyebrow">In this guide</p><ol>{article.sections.map((section,index)=><li key={section.heading}><a href={`#section-${index+1}`}>{section.heading}</a></li>)}</ol></nav>
+          <div className="post-aside-card">
+            <div className="post-aside-art"><Image src="/images/faddey-property-5.png" alt="Faddey Inn AC room" fill sizes="340px" /></div>
+            <div className="post-aside-copy"><p className="eyebrow">Stay at Faddey Inn</p><h2>{booking.heading}</h2><ul><li>Standard &amp; Deluxe AC rooms</li><li>Hot water · Wi-Fi · Power backup</li><li>Car parking · Vazhaiyadi, Nazareth</li></ul><BookingForm message={booking.message} compact /><a className="post-aside-call" href={`tel:${PHONE}`}>or call {PHONE_LABEL}</a></div>
+          </div>
+        </aside>
+      </div>
+      <section className="post-related" aria-labelledby="related-title"><h2 id="related-title">Plan more of your trip</h2><div className="blog-grid">{related.map(item=><article className="blog-card" key={item.slug}><Link href={`/blogs/${item.slug}`} className="blog-card-art"><BlogArt article={item} sizes="(max-width:700px) 100vw, 33vw" /></Link><p className="blog-meta"><span>{item.category}</span>{item.readTime}</p><h3><Link href={`/blogs/${item.slug}`}>{item.title}</Link></h3><div className="blog-card-actions"><Link className="blog-read" href={`/blogs/${item.slug}`}>Read</Link><a className="blog-book" href={whatsappLink(bookingFor(item).message)}>Book for this trip ↗</a></div></article>)}</div></section>
+    </main>
+    <div className="post-mobile-bar"><span>{booking.heading}</span><a href={whatsappLink(booking.message)}>Check availability ↗</a></div>
+    <SiteFooter />
+  </div>;
 }
