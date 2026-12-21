@@ -90,6 +90,10 @@ export default function InnWebsite() {
   const [category, setCategory] = useState(categories[0]);
   const [circuit, setCircuit] = useState(0);
   useEffect(() => {
+    document.documentElement.classList.toggle("menu-open", menu);
+    return () => document.documentElement.classList.remove("menu-open");
+  }, [menu]);
+  useEffect(() => {
     const onKey = (event: KeyboardEvent) => { if (event.key === "Escape") setMenu(false); };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -114,7 +118,8 @@ export default function InnWebsite() {
       <a href="#home" aria-label="Faddey Inn home"><Image src="/faddey-logo-cream.png" alt="Faddey Inn" width={859} height={1163} priority /></a>
       <nav id="main-navigation" aria-label="Main navigation" className={menu ? "inn-nav open" : "inn-nav"}>
         {[["Our story", "about"], ["Stay", "rooms"], ["Discover", "experiences"], ["Find us", "location"]].map(([label,id]) => <a key={id} href={`#${id}`} onClick={() => setMenu(false)}>{label}</a>)}
-      <Link href="/blogs">Blogs</Link></nav>
+      <Link href="/blogs" onClick={() => setMenu(false)}>Blogs</Link>
+        <div className="mobile-menu-extras"><a className="lux-pill" href={`${whatsapp}?text=Hello%20Faddey%20Inn%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay.`} onClick={() => setMenu(false)}>Book on WhatsApp <span className="lux-pill-icon"><MessageCircle size={15} aria-hidden="true" /></span></a><a className="mobile-menu-phone" href="tel:+917200864304">+91 72008 64304</a><p>35/9, First St, YMCA Square, Vazhaiyadi, Nazareth</p></div></nav>
       <a className="inn-button small" href={`${whatsapp}?text=Hello%20Faddey%20Inn%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay.`}>Book a Room</a>
       <button className="menu-toggle" aria-label={menu ? "Close menu" : "Open menu"} aria-expanded={menu} aria-controls="main-navigation" onClick={() => setMenu(!menu)}>{menu ? "Close −" : "Menu +"}</button>
     </header>
