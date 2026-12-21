@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import Lenis from "lenis";
+import { Asterisk } from "lucide-react";
 
 export function SmoothScroll() {
   useEffect(() => {
@@ -42,13 +43,13 @@ export function ScrollStatement() {
     update(); window.addEventListener("scroll", schedule, {passive:true}); window.addEventListener("resize", schedule); media.addEventListener("change",schedule);
     return () => {cancelAnimationFrame(frame); window.removeEventListener("scroll",schedule); window.removeEventListener("resize",schedule); media.removeEventListener("change",schedule);};
   }, []);
-  return <div className="scroll-statement-wrap"><p className="eyebrow">The joy of being here</p><p className="scroll-statement" ref={ref}>{text.split(" ").map((word,index) => <span key={index}>{word} </span>)}</p><span className="statement-flower" aria-hidden="true">✳</span></div>;
+  return <div className="scroll-statement-wrap"><p className="eyebrow">The joy of being here</p><p className="scroll-statement" ref={ref}>{text.split(" ").map((word,index) => <span key={index}>{word} </span>)}</p><span className="statement-flower" aria-hidden="true"><Asterisk size={48} strokeWidth={1.5} /></span></div>;
 }
 
 const moments = [
-  { label:"Arrive", title:"Close the door.\nLet the day slow down.", copy:"A clean, air-conditioned room, wooden furnishings and a warm welcome in Nazareth.", image:"/images/faddey-property-6.png", alt:"Made-up double bed and wooden wardrobe at Faddey Inn", href:"#rooms", link:"Find your room" },
+  { label:"Arrive", title:"Close the door.\nLet the day slow down.", copy:"A clean, air-conditioned room, wooden furnishings and a warm welcome in Nazareth.", image:"/images/executive-room.jpg", alt:"Executive room at Faddey Inn with a wide double bed, wooden wardrobe and cane chair", href:"#rooms", link:"Find your room" },
   { label:"Discover", title:"Start in Nazareth.\nSee where it takes you.", copy:"Coastal villages, ancient stories and living traditions. Follow your curiosity around southern Tamil Nadu.", image:"/images/nazareth-discovery-map-v2.png", alt:"Illustrated landscape around Nazareth", href:"#discovery-map", link:"Open the discovery map" },
-  { label:"Return", title:"A little more exploring.\nA restful place to return.", copy:"From a family visit to a day by the sea, end the day with the simple comforts of Faddey Inn.", image:"/images/faddey-property-5.png", alt:"Faddey Inn room with white bed linen and air conditioning", href:"#reservation", link:"Plan your stay" },
+  { label:"Return", title:"A little more exploring.\nA restful place to return.", copy:"From a family visit to a day by the sea, end the day with the simple comforts of Faddey Inn.", image:"/images/hero-sitting-corner.jpg", alt:"Two cane chairs and a wooden table in a quiet corner of Faddey Inn", href:"#reservation", link:"Plan your stay" },
 ];
 
 export function ScrollMoments() {
@@ -71,5 +72,5 @@ export function ScrollMoments() {
     update(); window.addEventListener("scroll",schedule,{passive:true});window.addEventListener("resize",schedule);
     return()=>{cancelAnimationFrame(frame);window.removeEventListener("scroll",schedule);window.removeEventListener("resize",schedule);};
   },[]);
-  return <section className="moments-track" ref={ref} aria-label="The Faddey Inn experience"><div className="moments-sticky"><div className="moments-top"><span>Faddey Inn · The experience</span><span>0{active+1} / 03</span></div><div className="moments-layout"><div className="moments-visual">{moments.map((moment,index)=><div className={`moment-image ${active>=index ? "revealed":""}`} key={moment.label}><Image src={moment.image} alt={moment.alt} fill sizes="(max-width:700px) 100vw, 55vw" /></div>)}</div><div className="moments-text">{moments.map((moment,index)=><article className={`moment-copy ${active===index ? "active":""}`} key={moment.label} aria-hidden={active!==index}><p className="eyebrow">0{index+1} — {moment.label}</p><h2>{moment.title.split("\n").map(line=><span key={line}>{line}<br /></span>)}</h2><p>{moment.copy}</p><a className="text-link" href={moment.href} tabIndex={active===index?0:-1}>{moment.link} ↗</a></article>)}</div></div><div className="moments-progress"><span ref={progress}/></div><div className="moments-mobile">{moments.map(moment=><article key={moment.label}><div><Image src={moment.image} alt={moment.alt} fill sizes="100vw" /></div><p className="eyebrow">{moment.label}</p><h3>{moment.title.replace("\n"," ")}</h3><p>{moment.copy}</p><a className="text-link" href={moment.href}>{moment.link} ↗</a></article>)}</div></div></section>;
+  return <section className="moments-track" ref={ref} aria-label="The Faddey Inn experience"><div className="moments-sticky"><div className="moments-top"><span>Faddey Inn · The experience</span><span>0{active+1} / 03</span></div><div className="moments-layout"><div className="moments-visual">{moments.map((moment,index)=><div className={`moment-image ${active>=index ? "revealed":""}`} key={moment.label}><Image src={moment.image} alt={moment.alt} fill sizes="(max-width:700px) 100vw, 55vw" /></div>)}</div><div className="moments-text">{moments.map((moment,index)=><article className={`moment-copy ${active===index ? "active":""}`} key={moment.label} aria-hidden={active!==index}><p className="eyebrow">0{index+1} — {moment.label}</p><h2>{moment.title.split("\n").map(line=><span key={line}>{line}<br /></span>)}</h2><p>{moment.copy}</p><a className="text-link" href={moment.href} tabIndex={active===index?0:-1}>{moment.link}</a></article>)}</div></div><div className="moments-progress"><span ref={progress}/></div><div className="moments-mobile">{moments.map(moment=><article key={moment.label}><div><Image src={moment.image} alt={moment.alt} fill sizes="100vw" /></div><p className="eyebrow">{moment.label}</p><h3>{moment.title.replace("\n"," ")}</h3><p>{moment.copy}</p><a className="text-link" href={moment.href}>{moment.link}</a></article>)}</div></div></section>;
 }

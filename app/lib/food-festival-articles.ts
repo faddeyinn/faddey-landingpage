@@ -8,12 +8,12 @@ export const foodFestivalArticles: Article[] = [
     title: "Kulasai Dasara: where to stay for Kulasekarapattinam’s great festival",
     description: "Thousands of devotees in Kali vesham, drums through the night and a seashore finale on Vijayadashami. How to experience Kulasai Dasara calmly, with a quiet room in Nazareth to return to.",
     category: "Festivals", readTime: "2 min read",
-    image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated coastline with a temple gopuram near Tiruchendur",
+    image: "/images/blog/kulasai-dasara-kulasekarapattinam-stay.jpg", imageAlt: "Costumed devotees carrying lamps at the Kulasai Dasara festival", imageCredit: { author: "Saravanaraj.madurai", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Dasara_Festival_at_Kulasekarapattinam.jpg" },
     sections: [
       { heading: "A festival unlike any other", paragraphs: ["Every year during Navaratri, the Mutharamman temple at Kulasekarapattinam — Kulasai to locals — hosts one of Tamil Nadu’s most spectacular festivals. Devotees who have taken vows dress as Kali, kings, saints and spirits, travelling from village to village with drums and collecting offerings before returning to the temple.", "The festival builds over roughly ten days and reaches its peak on Vijayadashami night, when the goddess’s victory over Mahishasura is enacted beside the sea in front of enormous crowds."] },
       { heading: "Why planning matters", paragraphs: ["Kulasekarapattinam is a small coastal town, and during Dasara it fills far beyond its size. Rooms close to the temple are scarce, roads slow down and the final night runs late.", "Staying slightly inland means you can choose the days you attend, rest properly between visits and avoid the most crowded lodging. Nazareth is roughly 30 km away by road, close enough to return the same night."] },
       { heading: "How to enjoy it respectfully", paragraphs: ["Remember that this is worship first and a spectacle second. Ask before photographing devotees in costume, keep clear of processions and follow the guidance of volunteers and police.", "Carry water, wear comfortable footwear and agree a meeting point with your group in case you are separated in the crowd. Check this year’s dates with the temple or local news, because they follow the Tamil calendar."] },
-      { heading: "Make Faddey Inn your festival base", paragraphs: ["Faddey Inn offers air-conditioned Standard and Deluxe rooms in Vazhaiyadi, Nazareth, with hot water, Wi-Fi, car parking and power backup — the comforts that matter after a long night on the shore.", "Festival dates book up early across the coast. Send us your dates and group size on WhatsApp and we will confirm availability before the rush."] },
+      { heading: "Make Faddey Inn your festival base", paragraphs: ["Faddey Inn offers air-conditioned Deluxe and Executive rooms in Vazhaiyadi, Nazareth, with hot water, Wi-Fi, car parking and power backup — the comforts that matter after a long night on the shore.", "Festival dates book up early across the coast. Send us your dates and group size on WhatsApp and we will confirm availability before the rush."] },
     ],
     sources: [],
     booking: { eyebrow: "Dasara dates fill early", heading: "Reserve your Kulasai Dasara room", copy: "Tell us which festival nights you plan to attend and how many are travelling. We’ll confirm availability straight away.", message: "Hello Faddey Inn, I’m planning to attend Kulasai Dasara and would like to check room availability for these dates:" },
@@ -23,7 +23,7 @@ export const foodFestivalArticles: Article[] = [
     title: "Tirunelveli halwa: a sweet worth the journey (and a room to come back to)",
     description: "Glossy, ghee-rich and served warm — Tirunelveli halwa is the city’s most famous taste. Here’s how to plan a halwa evening from Nazareth.",
     category: "Local flavours", readTime: "2 min read",
-    image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated riverside town on the Tamirabarani",
+    image: "/images/blog/tirunelveli-halwa-guide.jpg", imageAlt: "Glossy Tirunelveli halwa with cashews served on a banana leaf", imageCredit: { author: "Sharmis Passions", url: "https://www.sharmispassions.com/", source: "none" },
     sections: [
       { heading: "What makes it special", paragraphs: ["Tirunelveli halwa is made from wheat, sugar and generous amounts of ghee, stirred for hours until it turns dark, glossy and wobbly. Locals will tell you the Tamirabarani’s water gives it a flavour no other town can copy.", "It is best eaten warm, scooped onto a piece of banana leaf straight from the shop — a very different experience from the boxed halwa you might buy to take home."] },
       { heading: "Go in the evening", paragraphs: ["Some of the most loved halwa shops near the Nellaiappar Temple open only in the evening, and queues form quickly. Pair a temple visit with a late-afternoon walk through the bazaar, then join the line as the lamps come on.", "Buy a few boxes for family before you leave — sealed packs travel well and make one of the most welcome gifts from the south."] },
@@ -43,7 +43,7 @@ export const foodFestivalArticles: Article[] = [
       { heading: "A sweet with a seafaring past", paragraphs: ["Thoothukudi’s macaroons are small, cone-shaped meringues made from egg whites, sugar and crushed cashew nuts, baked until crisp outside and slightly chewy inside. They are often linked to the town’s long history of European trade and its Christian bakery traditions.", "Unlike French macarons, there is no filling — just a delicate, nutty bite that dissolves almost instantly."] },
       { heading: "Buying them fresh", paragraphs: ["Long-running bakeries in central Thoothukudi still bake macaroons daily. Buy them fresh, keep the box dry and away from heat, and they will survive the trip home.", "They make a perfect gift for family, so many visitors buy extra on the way back to their stay."] },
       { heading: "A Thoothukudi day out", paragraphs: ["Thoothukudi is around 50 km from Nazareth. Visit Our Lady of Snows Basilica, watch the cranes and ships at the harbour, walk the seafront and finish with a macaroon run before heading back.", "Leave early to beat the midday heat and give yourself time to explore without hurrying."] },
-      { heading: "Rest in Nazareth", paragraphs: ["After a day by the port, come back to a quiet, air-conditioned room at Faddey Inn. Send us your dates on WhatsApp and we’ll hold a Standard or Deluxe room for you."] },
+      { heading: "Rest in Nazareth", paragraphs: ["After a day by the port, come back to a quiet, air-conditioned room at Faddey Inn. Send us your dates on WhatsApp and we’ll hold a Deluxe or Executive room for you."] },
     ],
     sources: [],
     booking: { eyebrow: "A sweet day trip", heading: "Book your base for Thoothukudi", copy: "Basilica, harbour, macaroons — then a peaceful night in Nazareth.", message: "Hello Faddey Inn, I’m planning a Thoothukudi day trip and would like to book a room. My dates are:" },
@@ -53,7 +53,7 @@ export const foodFestivalArticles: Article[] = [
     title: "Tiruchendur Kanda Sashti: planning your stay for Soorasamharam",
     description: "Kanda Sashti brings huge crowds to Tiruchendur’s seashore Murugan temple. How to plan the festival days, avoid the crush and still sleep well.",
     category: "Festivals", readTime: "2 min read",
-    image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated Tiruchendur temple beside the sea",
+    image: "/images/blog/tiruchendur-kanda-sashti-stay.jpg", imageAlt: "The Tiruchendur temple tower seen across the seashore at dusk", imageCredit: { author: "Rahuljeswin", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Tiruchendur_temple_seashore.jpg" },
     sections: [
       { heading: "The festival", paragraphs: ["Kanda Sashti is a six-day festival in the Tamil month of Aippasi, usually falling in October or November. At Tiruchendur, one of Lord Murugan’s six sacred abodes, it ends with Soorasamharam — the enactment of Murugan’s victory over the demon Soorapadman on the seashore.", "Many devotees fast through the festival days, and the final evening draws one of the largest gatherings of the year."] },
       { heading: "Staying away from the crush", paragraphs: ["Lodging near the temple is in very high demand during Kanda Sashti, and prices rise accordingly. Nazareth is about 24 km away, so you can travel in for the rituals you want to attend and return to a calm room afterwards.", "Leave extra time for traffic on the main festival day and agree a meeting point if you are travelling as a family."] },
@@ -68,7 +68,7 @@ export const foodFestivalArticles: Article[] = [
     title: "Udangudi karupatti: the palm jaggery of the red-sand country",
     description: "Made from palmyra sap on the red soils near Udangudi, karupatti is the south’s traditional sweetener. Meet the palm country just south of Nazareth.",
     category: "Local flavours", readTime: "2 min read",
-    image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated red sand dunes and palmyra palms",
+    image: "/images/blog/udangudi-karupatti-palm-jaggery.jpg", imageAlt: "Karupatti paniyaram made with palm jaggery", imageCredit: { author: "Sengolkural", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Karupatti_Paniyaram.JPG" },
     sections: [
       { heading: "From palm to block", paragraphs: ["Karupatti is jaggery made by boiling the sweet sap of the palmyra palm until it thickens, then setting it in moulds. The palms around Udangudi grow on the region’s famous red sands, and Udangudi panangkarupatti has been recognised with a Geographical Indication tag.", "Its taste is deeper and less sharp than cane sugar — try it in coffee, sweets or simply broken into pieces."] },
       { heading: "Seeing the palm country", paragraphs: ["The landscape between Nazareth, Udangudi and Theri Kaadu is dotted with palmyra palms and red dunes. Early morning is the best time to see climbers collecting sap, before the day gets hot.", "Ask locally before entering private groves, and buy directly from producers or established shops so you take home the real thing."] },
@@ -83,7 +83,7 @@ export const foodFestivalArticles: Article[] = [
     title: "A sweets trail from Nazareth: halwa, macaroons, karupatti and kadalai mittai",
     description: "Four famous tastes within reach of Nazareth — and how to plan a two-night stay so you can enjoy every one of them without rushing.",
     category: "Local flavours", readTime: "2 min read",
-    image: "/images/faddey-property-6.png", imageAlt: "A made-up double room at Faddey Inn",
+    image: "/images/blog/south-tamil-nadu-sweets-trail.jpg", imageAlt: "A busy traditional halwa shop counter in Tirunelveli", imageCredit: { author: "Manukrishnan80", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Iruttukadai_halwa_shop_Thirunelveli_(26478).jpg" },
     sections: [
       { heading: "Four sweets, four towns", paragraphs: ["Tirunelveli halwa — warm, glossy and rich with ghee. Thoothukudi macaroons — crisp cashew meringues from the port city. Udangudi karupatti — palm jaggery from the red-sand country. And Kovilpatti kadalai mittai — the GI-tagged peanut and jaggery candy from the north of the district.", "Each one belongs to a different town, which makes a sweets trail a lovely excuse to see the region."] },
       { heading: "A two-night plan", paragraphs: ["Day one: a slow morning in Nazareth, an afternoon at Udangudi and Theri Kaadu, and an early night. Day two: Tirunelveli for the temple, the Porunai Museum and halwa in the evening.", "If you have a third day, head to Thoothukudi for the basilica, the harbour and macaroons, then pick up kadalai mittai on the way if your route passes Kovilpatti."] },
@@ -98,7 +98,7 @@ export const foodFestivalArticles: Article[] = [
     title: "Manapad: cliffs, the sea and the Holy Cross feast",
     description: "Manapad’s clifftop Holy Cross Church and its September feast draw pilgrims from across the south. How to plan a calm visit from Nazareth.",
     category: "Festivals", readTime: "2 min read",
-    image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated white church on the cliffs at Manapad",
+    image: "/images/blog/manapad-holy-cross-feast-stay.jpg", imageAlt: "Holy Cross Church at Manapad under a deep blue sky", imageCredit: { author: "Manojz Kumar", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Manapad_Church.jpg" },
     sections: [
       { heading: "A church on the cliffs", paragraphs: ["Manapad is a coastal village south of Tiruchendur, known for its rocky headland, wide sea views and the historic Holy Cross Church. Its long Catholic heritage makes it one of the most visited pilgrim spots on this coast.", "Even outside feast days, sunset from the cliffs is one of the most memorable sights in the area."] },
       { heading: "Feast days", paragraphs: ["The Holy Cross feast is celebrated in September, when the village fills with pilgrims, processions and stalls. Confirm this year’s schedule with the parish before you travel.", "On feast days, arrive early, carry water and be prepared for parking a short walk from the church."] },

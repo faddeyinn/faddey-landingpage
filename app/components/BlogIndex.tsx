@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Fragment, useState } from "react";
 import type { Article } from "../lib/articles";
 import { artFor, whatsappLink } from "../lib/blog-booking";
+import { Check } from "lucide-react";
 
 type Card = Pick<Article, "slug" | "title" | "description" | "category" | "readTime" | "image" | "imageAlt"> & { bookingMessage: string };
 
@@ -30,7 +31,7 @@ export default function BlogIndex({ cards }: { cards: Card[] }) {
         <p className="blog-meta"><span>{featured.category}</span>{featured.readTime}</p>
         <h2><Link href={`/blogs/${featured.slug}`}>{featured.title}</Link></h2>
         <p>{featured.description}</p>
-        <div className="blog-card-actions"><Link className="blog-read" href={`/blogs/${featured.slug}`}>Read the guide</Link><a className="blog-book" href={whatsappLink(featured.bookingMessage)}>Book for this trip ↗</a></div>
+        <div className="blog-card-actions"><Link className="blog-read" href={`/blogs/${featured.slug}`}>Read the guide</Link><a className="blog-book" href={whatsappLink(featured.bookingMessage)}>Book for this trip</a></div>
       </div>
     </article>}
     <div className="blog-grid">
@@ -40,11 +41,11 @@ export default function BlogIndex({ cards }: { cards: Card[] }) {
           <p className="blog-meta"><span>{card.category}</span>{card.readTime}</p>
           <h3><Link href={`/blogs/${card.slug}`}>{card.title}</Link></h3>
           <p>{card.description}</p>
-          <div className="blog-card-actions"><Link className="blog-read" href={`/blogs/${card.slug}`}>Read</Link><a className="blog-book" href={whatsappLink(card.bookingMessage)}>Book for this trip ↗</a></div>
+          <div className="blog-card-actions"><Link className="blog-read" href={`/blogs/${card.slug}`}>Read</Link><a className="blog-book" href={whatsappLink(card.bookingMessage)}>Book for this trip</a></div>
         </article>
         {index === 5 && <aside className="blog-banner">
           <div className="blog-banner-art"><Image src="/images/faddey-property-5.png" alt="Faddey Inn AC room with a double bed" fill sizes="(max-width:900px) 100vw, 40vw" /></div>
-          <div className="blog-banner-copy"><p className="eyebrow">Faddey Inn · Vazhaiyadi, Nazareth</p><h3>Every journey here ends in a good night’s sleep.</h3><ul><li>Standard &amp; Deluxe AC rooms</li><li>Hot water · Wi-Fi · Power backup</li><li>On-site car parking</li></ul><a className="blog-cta" href={whatsappLink("Hello Faddey Inn, I’d like to check room availability.")}>Check availability ↗</a></div>
+          <div className="blog-banner-copy"><p className="eyebrow">Faddey Inn · Vazhaiyadi, Nazareth</p><h3>Every journey here ends in a good night’s sleep.</h3><ul><li><Check size={14} aria-hidden="true" />Deluxe &amp; Executive AC rooms</li><li><Check size={14} aria-hidden="true" />Hot water · Wi-Fi · Power backup</li><li><Check size={14} aria-hidden="true" />On-site car parking</li></ul><a className="blog-cta" href={whatsappLink("Hello Faddey Inn, I’d like to check room availability.")}>Check availability</a></div>
         </aside>}
       </Fragment>)}
     </div>

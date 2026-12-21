@@ -31,7 +31,7 @@ const MAP_ART = "/images/nazareth-discovery-map-v2.png";
 function PlaceCard({ place }: { place: Place }) {
   return <div className="map-card-body" key={place.id}>
     {place.photo && <div className="map-card-photo"><Image src={place.photo} alt={`${place.name} photo`} fill sizes="300px" /></div>}
-    <div className="map-card-copy"><p className="eyebrow">{place.area}</p><h3>{place.name}</h3>{place.km > 0 && <p className="map-card-distance">≈ {place.km} km from Faddey Inn</p>}<p>{place.description}</p><a className="map-card-button" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.query)}`} target="_blank" rel="noreferrer"><span aria-hidden="true">↗</span> {place.action}</a></div>
+    <div className="map-card-copy"><p className="eyebrow">{place.area}</p><h3>{place.name}</h3>{place.km > 0 && <p className="map-card-distance">≈ {place.km} km from Faddey Inn</p>}<p>{place.description}</p><a className="map-card-button" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.query)}`} target="_blank" rel="noreferrer">{place.action}</a></div>
   </div>;
 }
 

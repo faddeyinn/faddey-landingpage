@@ -19,8 +19,10 @@ const optima = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: "Faddey Inn | Room Stays in Nazareth",
   description: "Room stays in Nazareth, Thoothukudi.",
+  openGraph: { images: [{ url: "/images/executive-room.jpg", alt: "Executive room at Faddey Inn, Nazareth" }] },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

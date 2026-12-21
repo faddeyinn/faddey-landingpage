@@ -12,8 +12,8 @@ export function BlogArt({ article, sizes, priority = false }: { article: Article
 
 export function BlogHeader() {
   return <header className="blog-header">
-    <Link href="/" aria-label="Faddey Inn home"><Image src="/faddey.svg" alt="Faddey Inn" width={130} height={48} /></Link>
+    <Link href="/" aria-label="Faddey Inn home"><Image src="/faddey-logo-ink.png" alt="Faddey Inn" width={859} height={1163} /></Link>
     <nav aria-label="Site"><Link href="/#rooms">Rooms</Link><Link href="/#discovery-map">Map</Link><Link href="/blogs">Blogs</Link></nav>
-    <div className="blog-header-actions"><a className="blog-call" href={`tel:${PHONE}`} aria-label="Call Faddey Inn">Call</a><a className="blog-cta" href={whatsappLink("Hello Faddey Inn, I’d like to check room availability.")}>Book a room <span aria-hidden="true">↗</span></a></div>
+    <div className="blog-header-actions"><a className="blog-call" href={`tel:${PHONE}`} aria-label="Call Faddey Inn">Call</a><a className="blog-cta" href={whatsappLink("Hello Faddey Inn, I’d like to check room availability.")}>Book a room</a></div>
   </header>;
 }

@@ -18,7 +18,7 @@ export function BookingForm({ message, compact = false }: { message: string; com
     <label><span>Check-in</span><input type="date" value={checkIn} onChange={event => setCheckIn(event.target.value)} /></label>
     <label><span>Nights</span><select value={nights} onChange={event => setNights(event.target.value)}>{["1", "2", "3", "4", "5", "6", "7+"].map(value => <option key={value}>{value}</option>)}</select></label>
     <label><span>Guests</span><select value={guests} onChange={event => setGuests(event.target.value)}>{["1", "2", "3", "4", "5", "6+"].map(value => <option key={value}>{value}</option>)}</select></label>
-    <label><span>Room</span><select value={room} onChange={event => setRoom(event.target.value)}>{["Any AC room", "Standard AC", "Deluxe AC"].map(value => <option key={value}>{value}</option>)}</select></label>
-    <button type="submit">Check availability <span aria-hidden="true">↗</span></button>
+    <label><span>Room</span><select value={room} onChange={event => setRoom(event.target.value)}>{["Any AC room", "Deluxe AC", "Executive AC"].map(value => <option key={value}>{value}</option>)}</select></label>
+    <button type="submit">Check availability</button>
   </form>;
 }

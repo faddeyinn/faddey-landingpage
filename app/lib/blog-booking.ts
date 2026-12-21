@@ -7,7 +7,7 @@ export const whatsappLink = (message: string) => `https://wa.me/917200864304?tex
 
 export type Booking = NonNullable<Article["booking"]>;
 
-const DEFAULT_BOOKING: Booking = { eyebrow: "Make Nazareth your starting point", heading: "Planning a stay?", copy: "Standard and Deluxe AC rooms in Vazhaiyadi, Nazareth. Tell us your dates and we’ll confirm availability.", message: "Hello Faddey Inn, I read your blog and would like to check room availability." };
+const DEFAULT_BOOKING: Booking = { eyebrow: "Make Nazareth your starting point", heading: "Planning a stay?", copy: "Deluxe and Executive AC rooms in Vazhaiyadi, Nazareth. Tell us your dates and we’ll confirm availability.", message: "Hello Faddey Inn, I read your blog and would like to check room availability." };
 
 // Booking prompts for the earlier guides, so every article closes with a trip-specific ask.
 const BOOKING_BY_SLUG: Record<string, Booking> = {
@@ -20,7 +20,7 @@ const BOOKING_BY_SLUG: Record<string, Booking> = {
   "two-days-in-nazareth": { eyebrow: "Two nights, no rush", heading: "Book your two-night stay", copy: "Send us your dates and we’ll help you shape a relaxed two-day plan around your room.", message: "Hello Faddey Inn, I’d like to book a two-night stay. My dates are:" },
   "heritage-outing-korkai-adichanallur": { eyebrow: "History on your doorstep", heading: "Base your heritage trip in Nazareth", copy: "Adichanallur and Korkai are an easy outing from Faddey Inn. Tell us your dates.", message: "Hello Faddey Inn, I’m planning to visit Adichanallur and Korkai and would like to book a room for:" },
   "work-trip-room-stay-nazareth": { eyebrow: "Here for work?", heading: "A reliable room for your work trip", copy: "Wi-Fi, power backup, AC and parking — confirm your dates and invoice needs on WhatsApp.", message: "Hello Faddey Inn, I’m in Nazareth for work and would like to book a room for:" },
-  "booking-ac-rooms-nazareth": { eyebrow: "Standard or Deluxe?", heading: "Ask us which room suits you", copy: "Tell us your dates and number of guests — we’ll recommend the right AC room and confirm availability.", message: "Hello Faddey Inn, I’d like to know the difference between Standard AC and Deluxe AC rooms and book for:" },
+  "booking-ac-rooms-nazareth": { eyebrow: "Deluxe or Executive?", heading: "Ask us which room suits you", copy: "Tell us your dates and number of guests — we’ll recommend the right AC room and confirm availability.", message: "Hello Faddey Inn, I’d like to know the difference between Deluxe AC and Executive AC rooms and book for:" },
   "tirunelveli-visit-from-nazareth": { eyebrow: "Tirunelveli by day", heading: "Come back to a quiet room", copy: "Temple, museum and halwa in Tirunelveli — then a restful night in Nazareth.", message: "Hello Faddey Inn, I’m planning a Tirunelveli day trip and would like to book a room for:" },
   "our-lady-of-snows-basilica-thoothukudi": { eyebrow: "Pilgrimage to Thoothukudi?", heading: "Book a peaceful stay nearby", copy: "Feast days fill quickly. Send us your dates and we’ll hold your room.", message: "Hello Faddey Inn, I’m visiting Our Lady of Snows Basilica and would like to book a room for:" },
   "tirunelveli-government-museum-guide": { eyebrow: "A curious traveller’s base", heading: "Stay in Nazareth, explore Tirunelveli", copy: "Museums, temples and markets by day — a calm AC room by night.", message: "Hello Faddey Inn, I’m planning to visit Tirunelveli’s museums and would like to book a room for:" },

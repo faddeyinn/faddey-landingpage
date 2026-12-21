@@ -1,5 +1,7 @@
 "use client";
 
+import { ChevronLeft, ChevronRight } from "lucide-react";
+
 const bookingSteps = [
   {
     step: "01",
@@ -87,16 +89,12 @@ export default function Reservation() {
                 <button
                   type="button"
                   className="hover:text-background/60 transition-colors"
-                >
-                  ‹
-                </button>
+                ><ChevronLeft size={16} aria-label="Previous month" /></button>
                 <span className="text-background/60">{month}</span>
                 <button
                   type="button"
                   className="hover:text-background/60 transition-colors"
-                >
-                  ›
-                </button>
+                ><ChevronRight size={16} aria-label="Next month" /></button>
               </div>
               <p>Availability calendar</p>
               <div className="flex items-center justify-center gap-4 mt-2 text-xs">
