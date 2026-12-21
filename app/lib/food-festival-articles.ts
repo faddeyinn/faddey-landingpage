@@ -38,7 +38,7 @@ export const foodFestivalArticles: Article[] = [
     title: "Thoothukudi macaroons: the Pearl City’s cashew sweet",
     description: "Light, crisp and full of cashew, Thoothukudi’s macaroons are a colonial-era bakery treat that became a southern icon. Where they come from and how to fit them into your trip.",
     category: "Local flavours", readTime: "2 min read",
-    image: "/images/nazareth-discovery-map-v2.png", imageAlt: "Illustrated port and basilica at Thoothukudi",
+    image: "/images/blog/thoothukudi-macaroons.jpg", imageAlt: "A green bowl piled with crisp, swirled Thoothukudi cashew macaroons", imageCredit: { author: "Yummy Tummy Aarthi", url: "https://www.yummytummyaarthi.com/", source: "none" },
     sections: [
       { heading: "A sweet with a seafaring past", paragraphs: ["Thoothukudi’s macaroons are small, cone-shaped meringues made from egg whites, sugar and crushed cashew nuts, baked until crisp outside and slightly chewy inside. They are often linked to the town’s long history of European trade and its Christian bakery traditions.", "Unlike French macarons, there is no filling — just a delicate, nutty bite that dissolves almost instantly."] },
       { heading: "Buying them fresh", paragraphs: ["Long-running bakeries in central Thoothukudi still bake macaroons daily. Buy them fresh, keep the box dry and away from heat, and they will survive the trip home.", "They make a perfect gift for family, so many visitors buy extra on the way back to their stay."] },

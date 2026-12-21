@@ -8,12 +8,16 @@ type Place = {name:string;category:string;detail:string;query:string};
 // Real photographs from Wikimedia Commons (credited below the rail); places without a suitable free photo keep the illustration.
 const photos:Record<string,{src:string;alt:string;credit:string}>={
   "Tiruchendur":{src:"/images/blog/day-trips-from-nazareth.jpg",alt:"Waves on the rocky shore beside the Tiruchendur Murugan temple",credit:"Aravind Sivaraj (CC BY-SA 3.0)"},
-  "Manapad":{src:"/images/blog/manapad-holy-cross-feast-stay.jpg",alt:"Holy Cross Church at Manapad under a deep blue sky",credit:"Manojz Kumar (CC BY-SA 4.0)"},
-  "Korkai & Adichanallur":{src:"/images/blog/heritage-outing-korkai-adichanallur.jpg",alt:"Ancient burial urns excavated at Adichanallur",credit:"Balurbala (CC BY-SA 4.0)"},
+  "Manapad":{src:"/images/explore/manapad.jpg",alt:"The great cross on the shore at Manapad, with Holy Cross Church behind",credit:""},
+  "Korkai & Adichanallur":{src:"/images/explore/adichanallur.jpg",alt:"Ancient burial urns uncovered in the red earth at Adichanallur",credit:""},
   "Vallanadu":{src:"/images/explore/vallanadu.jpg",alt:"A blackbuck, the antelope protected at Vallanadu, in dry grassland",credit:"Tisha Mukherjee (CC BY-SA 4.0)"},
   "Mudalur & Udankudi":{src:"/images/explore/udankudi.jpg",alt:"Stalls of vegetables at the Udankudi Monday market",credit:"Perumalism (CC BY-SA 4.0)"},
   "Thoothukudi":{src:"/images/blog/our-lady-of-snows-basilica-thoothukudi.jpg",alt:"Our Lady of Snows Basilica, Thoothukudi",credit:"balaboss (public domain)"},
   "Tirunelveli & Palayamkottai":{src:"/images/explore/palayamkottai-cathedral.jpg",alt:"The white spire of Holy Trinity Cathedral, Palayamkottai, under a blue sky",credit:"Shyamal (CC BY-SA 4.0)"},
+  "Nalumavadi":{src:"/images/explore/nalumavadi.jpg",alt:"Praying-hands sculpture before the Tabernacle of God at Jesus Redeems, Nalumavadi",credit:"Justdial"},
+  "Theri Kaadu":{src:"/images/explore/theri.jpg",alt:"Aerial view of a road through the red sand dunes and scrub of Theri Kaadu",credit:""},
+  "Punnaikayal":{src:"/images/explore/punnaikayal.jpg",alt:"A rocky breakwater running out into the sea on the Thoothukudi coast",credit:"Justdial"},
+  "Kayalpattinam":{src:"/images/explore/kayalpattinam.jpg",alt:"A green-domed mosque with tall white minarets in Kayalpattinam",credit:"Traversing Tradition"},
   "Kulasekarapattinam":{src:"/images/blog/kulasai-dasara-kulasekarapattinam-stay.jpg",alt:"Costumed devotees carrying lamps at the Kulasai Dasara festival",credit:"Saravanaraj.madurai (CC BY-SA 4.0)"},
 };
 const positions:Record<string,string>={"Tiruchendur":"78% 55%","Manapad":"73% 93%","Nalumavadi":"25% 55%","Korkai & Adichanallur":"52% 28%","Theri Kaadu":"40% 96%","Punnaikayal":"96% 35%","Vallanadu":"0% 6%","Mudalur & Udankudi":"10% 62%","Thoothukudi":"94% 0%","Tirunelveli & Palayamkottai":"25% 55%","Kayalpattinam":"92% 55%","Kulasekarapattinam":"78% 60%"};
@@ -72,6 +76,6 @@ export default function ExploreGallery({places,categories,category,onCategoryCha
     <div className={`explore-gallery-window ${dragging?"dragging":""}`} ref={rail} data-lenis-prevent-horizontal onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={endDrag} onPointerCancel={endDrag} onPointerLeave={endDrag} data-cursor="Drag" onClickCapture={event=>{if(drag.current.moved){event.preventDefault();event.stopPropagation();drag.current.moved=false;}}} onDragStart={event=>event.preventDefault()}>
       <div className="explore-gallery-rail">{shown.map((place,index)=><a key={place.name} className="destination explore-gallery-card" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.query)}`} target="_blank" rel="noreferrer" onFocus={event=>event.currentTarget.scrollIntoView({block:"nearest",inline:"center"})}>{photos[place.name]?<div className="explore-card-art photo"><Image src={photos[place.name].src} alt={photos[place.name].alt} fill sizes="(max-width:700px) 82vw, 30vw" loading="eager"/></div>:<div className="explore-card-art" role="img" aria-label={`Illustrated landscape inspired by ${place.name}`} style={{backgroundPosition:positions[place.name]||"50% 50%"}}/>}<div className="explore-card-shade"/><span className="explore-card-number">{String(index+1).padStart(2,"0")} / {String(shown.length).padStart(2,"0")}</span><div className="explore-card-caption"><h3>{place.name}</h3><span className="explore-card-rule"/><p>{place.detail}</p><span className="explore-card-link">Discover on Google Maps</span></div></a>)}</div>
     </div>
-    <div className="explore-gallery-note"><p>Swipe, drag or use the arrows to explore.<small className="explore-credits">Photos via Wikimedia Commons: {Object.entries(photos).map(([name,photo])=>`${name} by ${photo.credit}`).join(" · ")}</small></p><a className="text-link" href="#discovery-map">See the discovery map</a></div>
+    <div className="explore-gallery-note"><p>Swipe, drag or use the arrows to explore.<small className="explore-credits">Photo credits: {Object.entries(photos).filter(([,photo])=>photo.credit).map(([name,photo])=>`${name} by ${photo.credit}`).join(" · ")}</small></p><a className="text-link" href="#discovery-map">See the discovery map</a></div>
   </section>;
 }

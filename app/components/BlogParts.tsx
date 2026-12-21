@@ -3,11 +3,11 @@ import Link from "next/link";
 import type { Article } from "../lib/articles";
 import { artFor, PHONE, whatsappLink } from "../lib/blog-booking";
 
-export function BlogArt({ article, sizes, priority = false }: { article: Article; sizes: string; priority?: boolean }) {
+export function BlogArt({ article, sizes, priority = false, eager = false }: { article: Article; sizes: string; priority?: boolean; eager?: boolean }) {
   const art = artFor(article);
   return art.isMap
     ? <span className="blog-art map-crop" role="img" aria-label={article.imageAlt} style={{ backgroundImage: `url(${art.src})`, backgroundPosition: art.focus }} />
-    : <span className="blog-art"><Image src={art.src} alt={article.imageAlt} fill sizes={sizes} priority={priority} /></span>;
+    : <span className="blog-art"><Image src={art.src} alt={article.imageAlt} fill sizes={sizes} priority={priority} loading={priority ? undefined : eager ? "eager" : undefined} /></span>;
 }
 
 export function BlogHeader() {

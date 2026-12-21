@@ -61,7 +61,7 @@ const facilities = [
   { icon: ShowerHead, name: "24/7 hot water", copy: "Hot water around the clock, for early temple starts and late returns alike.", image: "hero-towels.jpg", alt: "Fresh white towels rolled on a wooden bench" },
   { icon: Wifi, name: "24/7 Wi-Fi", copy: "Stay connected to plan the next day, share the photos or catch up on work.", image: "hero-sitting-corner.jpg", alt: "Two cane chairs and a wooden table in a quiet corner" },
   { icon: Zap, name: "24/7 power backup", copy: "Power backup keeps the lights and fans on, whatever the weather does.", image: "executive-room.jpg", alt: "Executive room with a wide double bed" },
-  { icon: Car, name: "Car parking", copy: "On-site parking for guests arriving by car, taxi or on a family road trip.", image: "hero-room-keys.jpg", alt: "A row of Faddey Inn room keys on a wooden counter" },
+  { icon: Car, name: "Car parking", copy: "On-site parking for guests arriving by car, taxi or on a family road trip.", image: "car-parking.jpg", alt: "The gated, paved driveway into Faddey Inn, lined with potted palms" },
   { icon: Cctv, name: "CCTV surveillance", copy: "CCTV across the common areas for added peace of mind.", image: "faddey-property-4.png", alt: "The illuminated tiled corridor at Faddey Inn" },
   { icon: CigaretteOff, name: "Smoke & alcohol-free", copy: "A calm, family-friendly house: no smoking and no drinking on the premises.", image: "hero-no-smoking-sign.jpg", alt: "No smoking and no drinking sign on a wooden door" },
 ];
@@ -192,7 +192,7 @@ export default function InnWebsite() {
       <section className="lux-journal inn-section">
         <h2 className="lux-title" data-reveal>Local stories,<br /><em>better journeys.</em></h2>
         <p className="lux-journal-lede">Festivals, sweets and day trips around Nazareth, written by the people who’ll host you.</p>
-        <div className="lux-journal-panel" data-reveal>{articles.slice(0,3).map(article => <Link className="lux-journal-card" href={`/blogs/${article.slug}`} key={article.slug}><div className="lux-journal-photo"><BlogArt article={article} sizes="(max-width: 900px) 100vw, 30vw" /><span className="lux-tag">{article.category}</span></div><p className="lux-journal-meta">{article.readTime}</p><h3>{article.title}</h3></Link>)}</div>
+        <div className="lux-journal-panel" data-reveal>{articles.slice(0,3).map(article => <Link className="lux-journal-card" href={`/blogs/${article.slug}`} key={article.slug}><div className="lux-journal-photo"><BlogArt article={article} sizes="(max-width: 900px) 100vw, 30vw" eager /><span className="lux-tag">{article.category}</span></div><p className="lux-journal-meta">{article.readTime}</p><h3>{article.title}</h3></Link>)}</div>
         <div className="lux-journal-more"><Link className="lux-pill dark" href="/blogs">All blogs & guides</Link></div>
       </section>
       <section id="reservation" className="booking-section inn-section" data-reveal><p className="eyebrow">Your next chapter starts here</p><h2>Stay a little.<br /><em>Discover a lot.</em></h2><p>Tell us your dates and the room you have in mind.<br />We’ll help you plan your stay.</p><a className="inn-button" href={`${whatsapp}?text=Hello%20Faddey%20Inn%2C%20please%20share%20room%20availability%20and%20rates.`}>Enquire on WhatsApp</a><a className="booking-phone" href="tel:+917200864304">+91 72008 64304</a></section>
