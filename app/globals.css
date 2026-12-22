@@ -1089,3 +1089,4 @@ html.lenis-smooth, html.lenis-smooth * { scroll-behavior: auto !important; }
 }
 @keyframes menu-in { from { opacity: 0; transform: translateY(-12px); } }
 @media (prefers-reduced-motion: reduce) { .inn-nav.open { animation: none; } }
+.site-credit a { display: inline; padding: 0; color: #e9d9b4; border-bottom: 1px solid #b8955a; }
