@@ -54,6 +54,8 @@ const deluxePhotos = [
 const executivePhotos = [
   { src: "executive-room-4.jpg", alt: "Faddey Inn Executive room with a wide double bed, wall-mounted AC and TV, overhead cabinets and a wooden bench" },
   { src: "executive-room.jpg", alt: "Faddey Inn Executive room with a wide double bed, wooden wardrobe and cane chair" },
+  { src: "executive-room-2.jpg", alt: "Executive room with a wide double bed, wooden headboard, wardrobe and cane chairs by the door" },
+  { src: "executive-room-3.jpg", alt: "Executive room with a mirrored wooden wardrobe, double bed, wall-mounted AC and cane chair" },
 ];
 
 const facilities = [
